@@ -9,7 +9,11 @@ from scipy.cluster.hierarchy import dendrogram, linkage
 
 # 1. Load Dataset
 
+<<<<<<< HEAD
 df = pd.read_csv("employee_data.csv")
+=======
+df = pd.read_csv("employee_dataset.csv")
+>>>>>>> 21ee613 (Practical 4 to 8)
 
 print("First 5 rows:")
 print(df.head())
